@@ -1,0 +1,19 @@
+{
+    "latestVersion": "1.13.0",
+    "latestBuild": 33,
+    "required": false,
+    "apkUrl": "https://github.com/jongsuri/app-releases/releases/download/rtalarm-v1.13.0/RTAlarm-1.13.0-33.apk",
+    "sha256": "85639dd76fe5a39f23b6e62ef449ade89b4c4baf3036e76fc9d3eb22a1029718",
+    "releases": [
+        {
+            "version": "1.13.0",
+            "title": "교대 알람으로 새로 만들기",
+            "changes": [
+                "원래 앱과 같은 화면·메뉴를 새로 만들었습니다.",
+                "근무표는 기준 당직일과 당직 주기(4~8일)로 자동 편성됩니다.",
+                "업데이트는 앱 안에서 직접 받아 설치합니다.",
+                "새 서명입니다. Google Play에서 받은 1.12.1 이하에서 올라올 때는 백업 후 지우고 새로 설치해서 복원해야 합니다."
+            ]
+        }
+    ]
+}
