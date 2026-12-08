@@ -1,10 +1,19 @@
 {
-    "latestVersion": "2.26",
-    "latestBuild": 26,
+    "latestVersion": "2.27",
+    "latestBuild": 27,
     "required": false,
-    "apkUrl": "https://github.com/jongsuri/app-releases/releases/download/webtoon-v2.26/WebtoonViewer-2.26-26.apk",
-    "sha256": "d0c5418bf80ba958500419e8ab7572ca6f1764e152f66fbbe95801273077246f",
+    "apkUrl": "https://github.com/jongsuri/app-releases/releases/download/webtoon-v2.27/WebtoonViewer-2.27-27.apk",
+    "sha256": "9696e5b93e19b7ab3fe60789da3dcb560d972195a00608505bd586b4de34ab12",
     "releases": [
+        {
+            "version": "2.27",
+            "title": "끌어올려 다음 화 - 덜 민감하게, 진동",
+            "changes": [
+                "맨 아래에서 끌어올려 다음 화로 갈 때 더 많이 올려야 넘어갑니다 (약 3~4cm).",
+                "처음 조금 끌 때는 안내가 뜨지 않고, 안내가 서서히 올라옵니다.",
+                "놓으면 넘어가는 상태(파란색)가 되는 순간 짧게 진동합니다."
+            ]
+        },
         {
             "version": "2.26",
             "title": "맨 아래에서 끌어올려 다음 화",
