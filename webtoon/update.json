@@ -1,10 +1,18 @@
 {
-    "latestVersion": "2.27",
-    "latestBuild": 27,
+    "latestVersion": "2.28",
+    "latestBuild": 28,
     "required": false,
-    "apkUrl": "https://github.com/jongsuri/app-releases/releases/download/webtoon-v2.27/WebtoonViewer-2.27-27.apk",
-    "sha256": "9696e5b93e19b7ab3fe60789da3dcb560d972195a00608505bd586b4de34ab12",
+    "apkUrl": "https://github.com/jongsuri/app-releases/releases/download/webtoon-v2.28/WebtoonViewer-2.28-28.apk",
+    "sha256": "807bc5444dc5c65d6031e32d3402a01efb4b2f5b66643ac81c575828b3e7ca91",
     "releases": [
+        {
+            "version": "2.28",
+            "title": "화면이 늘어나던 문제 수정",
+            "changes": [
+                "맨 아래에서 끌어올려 다음 화로 넘어간 뒤 화면 아래쪽이 늘어난 채로 남던 문제를 고쳤습니다.",
+                "이미 늘어나 있으면 앱을 한 번 껐다 켜면 풀립니다."
+            ]
+        },
         {
             "version": "2.27",
             "title": "끌어올려 다음 화 - 덜 민감하게, 진동",
